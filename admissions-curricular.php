@@ -23,10 +23,10 @@ require 'partials/page-hero.php';
       <h2>From Three Months to Grade 9</h2>
       <p>Our facility caters for early years starters (6 months up to 5 years) through
         preschoolers, and primary school from kindergarten up to Grade 9. Currently our physical
-        school is still growing. Our classes go up to Grade 2, with room for expansion as more
+        school is still growing. Our classes go up to Grade 4, with room for expansion as more
         classes are added, a work in progress. We admit children from three months of age into our
         daycare and preschool.</p>
-      <p>The academic year starts each January, but admissions are ongoing throughout the year. Our
+      <p>The academic year starts each September, but admissions are ongoing throughout the year. Our
         school term runs 14–16 weeks per quarter. We welcome students from every background who
         will add love, value, and rich culture to our community.</p>
     </div>
@@ -49,11 +49,11 @@ require 'partials/page-hero.php';
           <h3>After-School Activities</h3>
           <p>Available weekly, Monday through Friday, between 17:00 and 19:00.</p>
         </article>
-        <article class="card">
+        <!-- <article class="card">
           <h3>Saturday School</h3>
           <p>Academic and social activities including swimming, Super Readers Club, homework
             help, and dance club, from 9am to 5pm.</p>
-        </article>
+        </article> -->
         <article class="card">
           <h3>Open House</h3>
           <p>The school opens for viewing and staff interaction a week before every new term.
@@ -84,7 +84,7 @@ require 'partials/page-hero.php';
         <p class="eyebrow">After-School Hour Rates</p>
         <h2>Flexible Care Pricing</h2>
         <ul class="checklist">
-          <li>Daily: GHS 20/hr</li>
+          <li>Daily: GHS 40/hr</li>
           <li>Weekly: GHS 150</li>
           <li>Monthly (4 weeks): GHS 600</li>
         </ul>
